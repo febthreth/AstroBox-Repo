@@ -1,4 +1,4 @@
- �t���1�^�C�t�!��̑��l����rv�
+ ��?v$�o�MO�Y��e���>�%�po��P��
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -440,9 +440,7 @@ force_paidp�
 com.ycc.tz.suishenxue随身学pro	quick_app"lafsyc*suishenxue-promax29f38682:media/图标.pngB5media/封面04-极简大字-主题设置-1200x800.pngJ学习J	快应用RxiaomiZxmb11Zxmb10Zxmb10nfcZxmb11nfcp�
 com.komoridev.projectile抛	quick_app"	KomoriDev*kovela-projectile203f85ce:media/icon.pngBmedia/cover.pngJ游戏J休闲J清新J治愈RxiaomiZxmrw5Z
 xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pZxmws3Z
-xmws4xringZxmws441Zxmws4Zxmws541Zxmws5p�
-circlestrat圆启res_pack"Alittlejelly*astrobox-resource-circlestrat2919d8cd:media/icon.pngBmedia/画板 53.pngJ圆形图标J多彩图标J渐变色彩RxiaomiZxmb10pZxmb11Zxmb11nfcb
-force_paidp�
+xmws4xringZxmws441Zxmws4Zxmws541Zxmws5p�
 com.fengyu.schedule风屿课程表	quick_app"zuanyingabc*%astrobox-resource-com-fengyu-schedule20e11054:&media/cropped_circle_image_resized.pngBmedia/头图_compressed.pngJ	课程表J免费J实用RxiaomiZxmb10pZxmb9pp�
 dawn_by_aurysian途灵破晓图标包res_pack"aurysian-yan*dawn-iconpack2437da7c:media/包管理.pngBmedia/cover-1.pngJ液态玻璃J	图标包J玻璃RxiaomiZxmb10pZxmb11Zxmb11nfcb
 force_paidp�
@@ -3861,9 +3859,6 @@ force_paidp�
 vibctr震动控制canopus"	xie100056*vibctr2a851e47:)media/黑白震动智能手环图标.webpB/media/震动音乐后端模块东方心经.webpJvibJ震动J音乐JmusicJ模块JplayerRxiaomiZxmb10pb
 force_paidp�
 app.kageoto.watch影律播放器	quick_app"Sakurakilove*#astrobox-resource-app-kageoto-watch22d1fbdf:media/16108.pngBmedia/29254.jpgJ音乐J	播放器J	快应用RxiaomiZxmrw6Zxmrw5Zxmws4Zxmws5Zxmws441b
-force_paidp�
-com.taskschd.dfwatch三角洲行动	quick_app"taskschd1145*&astrobox-resource-com-taskschd-dfwatch2ba7ffce:media/logo.pngBmedia/图片2-压缩.jpgJ	搜打撤J战术设计J据点争夺J	三角洲J枪战RxiaomiZxmrw5Zxmrw6Z
-xmrw5xringZxmb10pZxmb9pb
 force_paidp�
 979870273367腕上生花表盘	watchface"mechanic42d-alt*astrobox-resource-9798702733672e4bcf5b:!media/腕上生花-Box图标.webpB3media/腕上生花-表盘款-双机对齐头图.jpgJ腕上生花J手写数字J互动表盘RxiaomiZxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmb9pZxmb10pb
 force_paidj�
@@ -3932,8 +3927,7 @@ qihe114514*$astrobox-resource-cn-cafestella-qihe298cd1e4:media/icon.pngB*media
 <__NSFW__>RxiaomiZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmrw6Z
 xmrw5xringZxmrw5Zxmb9pZxmws3Z
 xmws4xringZxmws441Zxmws4Zxmws541Zxmws5b
-force_paidp�
-	starglide快应用动画补全canopus"taskschd1145*astrobox-resource-starglide292d461c:media/1000108254.webpBmedia/download.pngJ系统美化J动画补全J交互优化RxiaomiZxmb10pZxmb9pZxmb11Zxmb11nfcZxmb10Zxmb10nfcp�
+force_paidp�
 com.skillman.chinesepoetry中文诗歌	quick_app"QiYongWu*,astrobox-resource-com-skillman-chinesepoetry262fc05e:media/logo.pngBmedia/中文诗歌海报.pngJ中文诗歌J	古诗词J	文言文J学习J古诗J诗歌J唐诗J宋词RxiaomiZxmrw5Z
 xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pZxmws3Z
 xmws4xringZxmws441Zxmws4Zxmws541Zxmws5b
@@ -4221,4 +4215,12 @@ force_paidp�
 com.skyline.fruitlite今天吃啥果	quick_app"
 Alexhuihui*'astrobox-resource-com-skyline-fruitlite255ed856:media/icon.pngBmedia/cover.jpgJ实用工具J水果J健康J打卡J离线J免费RxiaomiZxmb9Zxmb9pZxmb10Zxmb10nfcZxmws3Zxmws4p�
 com.skyline.waterlite极简喝水	quick_app"
-Alexhuihui*'astrobox-resource-com-skyline-waterlite2ca5e8fb:media/icon.pngBmedia/cover.jpgJ实用工具J喝水J健康J打卡J离线J免费RxiaomiZxmb9Zxmb9pZxmb10Zxmb10nfcZxmws3Zxmws4p
+Alexhuihui*'astrobox-resource-com-skyline-waterlite2ca5e8fb:media/icon.pngBmedia/cover.jpgJ实用工具J喝水J健康J打卡J离线J免费RxiaomiZxmb9Zxmb9pZxmb10Zxmb10nfcZxmws3Zxmws4p�
+	starglide快应用动画补全canopus"taskschd1145*astrobox-resource-starglide2fb8b715:media/1000108254.webpBmedia/download.pngJ系统美化J动画补全J交互优化RxiaomiZxmb10pZxmb9pZxmb11Zxmb11nfcZxmb10Zxmb10nfcp�
+com.taskschd.dfwatch三角洲行动	quick_app"taskschd1145*&astrobox-resource-com-taskschd-dfwatch2ccbab7c:media/logo.pngBmedia/图片2-压缩.jpgJ	搜打撤J战术设计J据点争夺J	三角洲J枪战RxiaomiZxmrw5Zxmrw6Z
+xmrw5xringZxmb10pZxmb9pb
+force_paidp�
+circlestrat圆启res_pack"Alittlejelly*astrobox-resource-circlestrat2e6abbb5:media/icon.pngBmedia/画板 53.pngJ圆形图标J多彩图标J渐变色彩RxiaomiZxmb10pZxmb11Zxmb11nfcb
+force_paidp�
+icu.wangchen.fatfish	大肥鱼	quick_app"wangchengzs*&astrobox-resource-icu-wangchen-fatfish2c74a374:>media/图标-方形满幅-人鱼女仆抱饭碗-1024x1024.webpB/media/c412ab48-f0d0-4934-b539-ee322e1df844.webpJ宠物J	大肥鱼J休闲RxiaomiZxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmrw6b
+force_paidp
